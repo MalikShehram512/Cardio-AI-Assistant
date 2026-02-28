@@ -1,0 +1,21 @@
+# --- User Interface ---
+gradio>=4.0.0          # The latest Gradio version for advanced UI themes and Blocks
+matplotlib>=3.8.0      # For generating high-quality Spectrogram and PCG graphs
+Pillow>=10.0.0         # For handling image/graph outputs professionally
+
+# --- Audio Processing & Visualization ---
+librosa>=0.10.1        # Gold standard for audio feature extraction (Spectrograms)
+soundfile>=0.12.1      # High-performance audio reading/writing
+numpy>=1.24.0          # Required for handling audio arrays
+
+# --- Machine Learning / AI Models ---
+torch>=2.0.0           # PyTorch backend required for audio models
+torchaudio>=2.0.0      # Audio processing tools compatible with PyTorch
+transformers>=4.35.0   # Hugging Face library to load audio models (like wav2vec2/Hubert)
+
+# --- LLM & Reasoning ---
+groq>=0.4.0            # Extremely fast Python client for accessing Llama 3 API
+python-dotenv>=1.0.0   # Professional way to securely load API keys from a .env file
+
+# --- Text-to-Speech ---
+gTTS>=2.5.0            # Google Text-to-Speech library
